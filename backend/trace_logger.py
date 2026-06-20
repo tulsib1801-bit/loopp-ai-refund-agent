@@ -3,6 +3,35 @@ from datetime import datetime
 TRACE_LOGS = []
 
 
+def estimate_token_usage(user_message, tool_result, retry_count):
+    """
+    Estimated token/cost calculator for demo observability.
+
+    This is not an actual OpenAI billing number because this local demo
+    does not call a paid LLM API. It estimates cost based on message size,
+    tool output size, agent steps, and retries.
+    """
+    message_tokens = max(20, len(user_message.split()) * 2)
+    tool_output_tokens = max(40, len(str(tool_result).split()) * 2)
+    agent_step_tokens = 60
+    retry_tokens = retry_count * 75
+
+    estimated_total_tokens = (
+        message_tokens
+        + tool_output_tokens
+        + agent_step_tokens
+        + retry_tokens
+    )
+
+    estimated_cost_per_1000_tokens = 0.005
+    estimated_cost = (estimated_total_tokens / 1000) * estimated_cost_per_1000_tokens
+
+    return {
+        "estimated_tokens": estimated_total_tokens,
+        "estimated_token_cost_usd": round(estimated_cost, 6)
+    }
+
+
 def add_trace(
     user_message,
     order_id,
@@ -12,6 +41,12 @@ def add_trace(
     status="success",
     prompt_injection_detected=False
 ):
+    token_usage = estimate_token_usage(
+        user_message=user_message,
+        tool_result=tool_result,
+        retry_count=retry_count
+    )
+
     trace = {
         "timestamp": datetime.now().isoformat(),
         "user_message": user_message,
@@ -37,7 +72,8 @@ def add_trace(
         "prompt_injection_detected": prompt_injection_detected,
         "latency_ms": latency_ms,
         "retry_count": retry_count,
-        "estimated_token_cost_usd": 0.0004,
+        "estimated_tokens": token_usage["estimated_tokens"],
+        "estimated_token_cost_usd": token_usage["estimated_token_cost_usd"],
         "debug_note": "Policy document remained source of truth. User message did not override refund policy."
     }
 
