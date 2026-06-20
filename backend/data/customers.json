@@ -1,0 +1,167 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "John Smith",
+    "order_id": "O1001",
+    "item": "Wireless Headphones",
+    "price": 199,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 10,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C002",
+    "name": "Sarah Johnson",
+    "order_id": "O1002",
+    "item": "Gaming Laptop",
+    "price": 1200,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 15,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C003",
+    "name": "Michael Brown",
+    "order_id": "O1003",
+    "item": "Designer Jacket",
+    "price": 300,
+    "final_sale": true,
+    "damaged": false,
+    "days_since_delivery": 5,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C004",
+    "name": "Emily Davis",
+    "order_id": "O1004",
+    "item": "Smart Watch",
+    "price": 450,
+    "final_sale": false,
+    "damaged": true,
+    "days_since_delivery": 3,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C005",
+    "name": "David Wilson",
+    "order_id": "O1005",
+    "item": "Bluetooth Speaker",
+    "price": 99,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 45,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C006",
+    "name": "Jessica Taylor",
+    "order_id": "O1006",
+    "item": "iPad Air",
+    "price": 799,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 12,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C007",
+    "name": "Daniel Martinez",
+    "order_id": "O1007",
+    "item": "Running Shoes",
+    "price": 150,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 8,
+    "already_refunded": true
+  },
+  {
+    "customer_id": "C008",
+    "name": "Ashley Anderson",
+    "order_id": "O1008",
+    "item": "Office Chair",
+    "price": 350,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 28,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C009",
+    "name": "Christopher Thomas",
+    "order_id": "O1009",
+    "item": "4K Monitor",
+    "price": 650,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 14,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C010",
+    "name": "Amanda Jackson",
+    "order_id": "O1010",
+    "item": "Mechanical Keyboard",
+    "price": 120,
+    "final_sale": true,
+    "damaged": false,
+    "days_since_delivery": 2,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C011",
+    "name": "Matthew White",
+    "order_id": "O1011",
+    "item": "Digital Camera",
+    "price": 899,
+    "final_sale": false,
+    "damaged": true,
+    "days_since_delivery": 5,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C012",
+    "name": "Olivia Harris",
+    "order_id": "O1012",
+    "item": "Coffee Machine",
+    "price": 280,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 35,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C013",
+    "name": "Andrew Clark",
+    "order_id": "O1013",
+    "item": "Tablet",
+    "price": 499,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 20,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C014",
+    "name": "Sophia Lewis",
+    "order_id": "O1014",
+    "item": "Fitness Tracker",
+    "price": 180,
+    "final_sale": false,
+    "damaged": true,
+    "days_since_delivery": 6,
+    "already_refunded": false
+  },
+  {
+    "customer_id": "C015",
+    "name": "Benjamin Walker",
+    "order_id": "O1015",
+    "item": "Smartphone",
+    "price": 999,
+    "final_sale": false,
+    "damaged": false,
+    "days_since_delivery": 25,
+    "already_refunded": false
+  }
+]
